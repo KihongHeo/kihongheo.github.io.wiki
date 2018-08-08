@@ -41,6 +41,6 @@ The developers can independently develop each module while the users can directl
 - Actively use the latest infrastructures (compiler, library, build system, etc) and explicitly specify the minimum requirements in the README file.
 
 - Do not use comments unless they are real comments.<br>
-If you want to disable some functionalities, remove it. If you want to optionally turn on the functionalities, make an option. If you do not know what to do, keep it in your local repository using `git stash` until you find the answer.
+If you want to disable some functionalities, remove it. If you want to optionally turn on the functionalities, make an option. If you do not know what to do, keep it in your local repository using `git stash` or a separate branch of your local repository until you find the answer.
 
 - Make two separate repositories for the main artifact and experiments; do not include any project-specific benchmarks and configurations into the main repository.
