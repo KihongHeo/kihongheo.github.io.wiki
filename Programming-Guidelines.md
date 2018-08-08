@@ -7,12 +7,12 @@
 - See the detailed instructions for each language in well-known style guides such as [Google Style Guide](http://google.github.io/styleguide).
 - Use many fancy plugins to support above features automatically in your editor (vim, emacs, eclipse, or etc).
 
-# System Builing
+# System Building
 
 - Implement in a top-down manner so that any members in your group can easily keep track of the status and contribute.<br>
-  Build an end-to-end system as soon as possible and then keep refining the coverage (e.g., functionality, performance, etc)
+  Build an end-to-end system as soon as possible and then keep expanding the coverage (e.g., functionality, performance, etc)
 
-- Actively use latest infrastructures (compiler, library, build system, etc) and explicitly specify the minimum requirements in the README file.
+- Actively use the latest infrastructures (compiler, library, build system, etc) and explicitly specify the minimum requirements in the README file.
 
 # Git and GitHub
 
