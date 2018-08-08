@@ -3,7 +3,7 @@
 - Do not use \tab; use whitespace because each editor interprets \tab differently.
 - Use _n_ whitespaces for indentation (_n_ is different from languages).
 - Remove trailing whitespace for better version control.
-- Make one line within _n_ columns (n is usually 80).
+- Make one line within _n_ columns (_n_ is usually 80).
 - See the detailed instructions for each language in well-known style guides such as [Google Style Guide](http://google.github.io/styleguide).
 - Use many fancy plugins to support above features automatically in your editor (vim, emacs, eclipse, or etc).
 
