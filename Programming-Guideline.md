@@ -1,0 +1,31 @@
+# Text Editing
+
+- Do not use \tab; use whitespace because each editor interprets \tab differently.
+- Use _n_ whitespaces for indentation (_n_ is different from languages).
+- Remove trailing whitespace for better version control.
+- Make one line within _n_ columns (n is usually 80).
+- See the detailed instructions for each language in well-known style guides such as [Google Style Guide](http://google.github.io/styleguide).
+- Use many fancy plugins to support above features automatically in your editor (vim, emacs, eclipse, or etc).
+
+# Git and GitHub
+
+- (If you work on a shared project repository) Fork the main repository (say, _upstream_) into your GitHub account (say, _origin_) and clone _origin_ into your local machine (say, _local_).
+
+  Work on your forked repository, _origin_, mainly and then push it back to the main repository when you believe something is really done to share with your collaborators. A common scenario:
+```
+# For upstream to origin in Github
+$ git clone <url_to_origin>
+$ git remote add upstream <url_to_upstream>
+$ git push origin   # push to origin
+$ git push upstream # push to upstream
+```
+
+- Actively commit to _local_ and refine your local commit history before pushing to _origin_ or _upstream_.
+
+  Clean up everything on your side and do not make unnecessary commits public such as fixing silly mistakes, compile errors, typos, and so on. To clean (i.e., change, squash, or reorder) the commit history, use `git rebase`, `git commit --amend` and so on. See [ProGit](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History).
+
+- Write `.gitignore` properly to hide all the irrelevant files when using `git status` and `git diff`.
+- Double check using `git status` and `git diff` before you commit.
+- Do not `merge` branches; do `rebase` to make the commit history a single straight line.
+- Do not change the history if it is published; all your collaborators will get into trouble.
+- For the detailed instruction, see the [ProGit](https://git-scm.com/book) book.
