@@ -5,7 +5,9 @@
 - Remove trailing whitespace for better version control.
 - Make one line within _n_ columns (_n_ is usually 80).
 - Use readable variable names following the convention for each community (e.g., javaVariable, ocaml_variable).
-- See the detailed instructions for each language in well-known style guides such as [Google Style Guide](http://google.github.io/styleguide).
+- See the detailed instructions for each language in well-known style guides:
+  * [Google Style Guide](http://google.github.io/styleguide)
+  * [C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 - Use many fancy plugins to support above features automatically in your editor (vim, emacs, eclipse, or etc).
 
 # Git and GitHub
