@@ -14,13 +14,23 @@
 # Version Control with Git
 
 - If you work on a shared project repository, fork the main repository (say, _upstream_) into your GitHub account (say, _origin_) and clone _origin_ into your local machine (say, _local_).<br>
-  Work on your forked repository, _origin_, mainly and then push it back to the main repository when you believe something is really done to share with your collaborators. A common scenario:
+- Work on your forked repository, _origin_, mainly and then push it back to the main repository when you believe something is really done to share with your collaborators. A common workflow is as follows:
 ```
-# For upstream to origin in Github
-$ git clone <url_to_origin>
-$ git remote add upstream <url_to_upstream>
-$ git push origin   # push to origin
-$ git push upstream # push to upstream
+Fork upstream to origin in Github
+Clone origin                                            : $ git clone <url_to_origin>
+Add upstream as a remote repository                     : $ git remote add upstream <url_to_upstream>
+While something to share is done:
+|  While something big is done:
+|  |  While something small is done:
+|  |  |  Commit your work in the local repository       : $ git commit
+|  |  EndWhile
+|  |  Squash and reorganize the local commits by topic  : $ git rebase [options]
+|  |  Push to origin                                    : $ git push origin
+|  EndWhile
+|  Carefully squash and reorganize the commits          : $ git rebase [options]
+EndWhile
+DON'T Squash and reorganize any public commits
+Push to upstream                                        : $ git push upstream
 ```
 
 - Actively commit to _local_ and refine your local commit history before pushing to _origin_ or _upstream_.<br>
