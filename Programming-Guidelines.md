@@ -8,7 +8,7 @@
 - See the detailed instructions for each language in well-known style guides:
   * [Google Style Guide](http://google.github.io/styleguide)
   * [C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
-- Use many fancy plugins to support above features automatically in your editor (vim, emacs, eclipse, or etc).
+- Actively use many fancy editor plugins and utilities to handle above features automatically.
   * [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 
 # Git and GitHub
