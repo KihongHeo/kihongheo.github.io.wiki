@@ -11,7 +11,7 @@
 - Actively use many fancy editor plugins and utilities to handle above features automatically.
   * [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 
-# Git and GitHub
+# Version Control with Git
 
 - If you work on a shared project repository, fork the main repository (say, _upstream_) into your GitHub account (say, _origin_) and clone _origin_ into your local machine (say, _local_).<br>
   Work on your forked repository, _origin_, mainly and then push it back to the main repository when you believe something is really done to share with your collaborators. A common scenario:
