@@ -14,9 +14,11 @@
 # Version Control with Git
 
 - If you work on a shared project repository, fork the main repository (say, _upstream_) into your GitHub account (say, _origin_) and clone _origin_ into your local machine (say, _local_).<br>
+- Actively commit to _local_ and refine your local commit history before pushing to _origin_ or _upstream_.<br>
+- Clean up everything on your side and do not make unnecessary commits public such as fixing silly mistakes, compile errors, typos, and so on. To clean (i.e., change, squash, or reorder) the commit history, use `git rebase`, `git commit --amend` and so on. See [ProGit](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History).
 - Work on your forked repository, _origin_, mainly and then push it back to the main repository when you believe something is really done to share with your collaborators. A common workflow is as follows:
 ```
-Fork upstream to origin in Github
+Fork upstream to origin on Github
 Clone origin                                            : $ git clone <url_to_origin>
 Add upstream as a remote repository                     : $ git remote add upstream <url_to_upstream>
 While something to share is done:
@@ -33,11 +35,7 @@ DON'T Squash and reorganize any public commits
 Push to upstream                                        : $ git push upstream
 ```
 
-- Actively commit to _local_ and refine your local commit history before pushing to _origin_ or _upstream_.<br>
-  Clean up everything on your side and do not make unnecessary commits public such as fixing silly mistakes, compile errors, typos, and so on. To clean (i.e., change, squash, or reorder) the commit history, use `git rebase`, `git commit --amend` and so on. See [ProGit](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History).
-
-- Create separate repositories for each independent program and put them together into a parent repository using `git submodule`.<br>
-The developers can independently develop each module while the users can directly check out and play with a single project.
+- Create separate repositories for each independent program and put them together into a parent repository using `git submodule`. The developers can independently develop each module while the users can directly check out and play with a single project.
 
 - Write `.gitignore` properly to hide all the irrelevant files when using `git status` and `git diff`.
 - Double check using `git status` and `git diff` before you commit.
